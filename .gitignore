@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+*.local
+*.log
+coverage/
+.DS_Store
+npm-debug.log*
+*.key
+*.pem
+*.token
+*.env
