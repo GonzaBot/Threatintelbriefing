@@ -6,7 +6,7 @@ La idea central es enseñar cómo convertir un prompt inicial en una aplicación
 
 ## ¿Por qué existe este proyecto?
 
-Este ejercicio está inspirado en el informe de clase contenido en [Informe_Vibe_Coding_v2.docx](Informe_Vibe_Coding_v2.docx). El objetivo es mostrar que el vibe coding no consiste solo en “pedirle cosas a la IA”, sino en:
+Este ejercicio está inspirado en el informe de clase contenido en [Informe_Vibe_Coding_v2.pdf](Informe_Vibe_Coding_v2.pdf). El objetivo es mostrar que el vibe coding no consiste solo en “pedirle cosas a la IA”, sino en:
 
 - definir una arquitectura clara,
 - pedir el problema de forma estructurada,
